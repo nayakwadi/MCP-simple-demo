@@ -1,0 +1,8 @@
+anthropic
+langchain-anthropic
+langchain-core
+langchain-mcp-adapters
+langgraph
+mcp
+python-dotenv
+wikipedia
